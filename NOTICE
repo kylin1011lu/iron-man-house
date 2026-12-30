@@ -1,0 +1,22 @@
+Malibu House — unofficial fan reconstruction
+
+The MIT license covers this project's original code, modeling contributions,
+and rendered previews, to the extent the contributors hold those rights.
+It does not license third-party characters, names, trademarks, vehicle designs,
+or pre-existing film/architectural designs represented by this reconstruction.
+Iron Man / Tony Stark and related properties belong to their respective owners.
+This project is not affiliated with or endorsed by Marvel, Disney, or the
+manufacturers of depicted vehicles.
+
+The public Blender copy is derived from the author's revision 22 working scene.
+It removes 11 packed film reference images and camera reference backgrounds,
+uses EXT_NEAR as the opening camera, uses CPU as the portable default render
+device, and replaces obsolete camera-source provenance paths with a relative
+filename. Geometry, materials, lights, and cameras are retained.
+
+Preview images are existing renders made from the project, not film stills.
+No film clips, soundtrack, voice-over, external fonts, or downloaded asset
+packages are distributed. Blender itself is not included.
+
+Historical Python scripts are supplied for study. They may refer to omitted
+intermediate scenes, reference images, reports, or local system fonts.
